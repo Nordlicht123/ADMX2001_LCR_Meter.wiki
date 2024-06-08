@@ -6,5 +6,8 @@ Welcome to the ADMX2001_LCR_Meter wiki!
 
 ![image](https://github.com/Nordlicht123/ADMX2001_LCR_Meter/assets/26651260/7ed29bff-8309-4b20-a692-1c5a0acc1c3c)
 
+![grafik](https://github.com/Nordlicht123/ADMX2001_LCR_Meter/assets/26651260/062cbbd0-af2b-4bb3-b274-ca9f4e7e6e5a)
+
+
 
 
